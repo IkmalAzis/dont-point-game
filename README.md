@@ -4,7 +4,6 @@ A webcam-based reflex game built with **Python**, **MediaPipe**, **OpenCV**, and
 A virtual hand points in a random direction — you have to turn your head the **opposite**
 way before the timer runs out. Miss it or move the wrong way and you lose a strike.
 
-<!-- Replace this with your own recording. See "Adding the demo GIF" below. -->
 ![Gameplay demo](assets/demo.gif)
 
 ## Features
@@ -76,12 +75,6 @@ dont-point/
 ├── assets/                # start_logo2.png, demo.gif
 └── music/                 # bg_music.mp3 (optional)
 ```
-
-## Adding the Demo GIF
-
-1. Record ~8–10 seconds of gameplay (OBS, ScreenToGif, or your phone).
-2. Convert to a GIF (e.g. [ezgif.com](https://ezgif.com/video-to-gif) or ScreenToGif).
-3. Save it as `assets/demo.gif` — the README will display it automatically.
 
 ## Known Limitations / Future Work
 
