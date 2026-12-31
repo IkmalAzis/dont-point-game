@@ -39,8 +39,8 @@ Requires **Python 3.9+** and a webcam.
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/dont-point.git
-cd dont-point
+git clone https://github.com/IkmalAzis/dont-point-game.git
+cd dont-point-game
 
 # 2. (Recommended) create a virtual environment
 python -m venv venv
@@ -85,4 +85,4 @@ dont-point/
 
 ## License
 
-Released under the MIT License. See `LICENSE` for details.
+Released under the MIT License.
